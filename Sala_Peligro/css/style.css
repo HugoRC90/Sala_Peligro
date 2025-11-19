@@ -1,0 +1,220 @@
+/*por el div interno en el que se aloja el fondo del login*/
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  box-sizing: border-box;
+}
+
+/*LOGIN*/
+#login_fondo {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bg-inicio {
+  background-image: url("../img/bg_inicio.png");
+}
+
+.bg-usuario {
+  background-image: url("../img/login_usuario.png");
+}
+
+.bg-password-focus {
+  background-image: url("../img/login_password_focus.png");
+}
+
+.bg-password-input {
+  background-image: url("../img/login_password_input.png");
+}
+
+#login_contenedor {
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 25px 35px;
+  border-radius: 10px;
+  color: white;
+  min-width: 280px;
+  border: 2px solid #f1c40f;
+}
+
+/*barra superior*/
+#barra_superior {
+  width: 100%;
+  background: #0b3d91;        /*Azul X-men*/
+  color: white;
+  padding: 12px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 4px solid #f1c40f; /* Amarillo XMEN*/
+}
+
+#barra_info {
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+}
+
+/* Botón superior (cerrar sesión) + botones generales */
+button,
+#btn_logout {
+  background: #f1c40f;     
+  color: #0b3d91;              
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+button:hover,
+#btn_logout:hover {
+  background: #ffe066;         /* Amarillo más claro */
+}
+
+
+/*TITULOS Y FORMULARIOS*/
+h1, h2 {
+  margin-left: 20px;
+  color: #0b3d91;
+  text-shadow: 1px 1px 0 #f1c40f;
+}
+
+form label {
+  display: block;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+form input,
+form select,
+form textarea {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+
+/* AMENAZAS (creación y edición)    */
+.amenazas-contenedor {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 20px;
+}
+
+.amenazas-col {
+  flex: 1;
+  min-width: 200px;
+  border: 2px solid #0b3d91;
+  border-radius: 6px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.amenaza {
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+}
+
+.amenaza.nivel-alt {
+  border: 4px solid #e0200e; /* Rojo alerta */
+}
+
+.amenaza.nivel-ok {
+  border: 4px solid #000204; /* negro */
+}
+
+/* CALENDARIO*/
+#contenedor_calendario {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+#cabecera_dias,
+#calendario_noviembre {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.dia_semana {
+    font-weight: bold;
+    text-align: center;
+    color: #0b3d91;
+}
+
+.dia_calendario {
+    border: 1px solid #aaa;
+    min-height: 90px;
+    padding: 4px;
+    box-sizing: border-box;
+    cursor: pointer;
+    font-size: 12px;
+    background: white;
+}
+
+.dia_calendario.otro_mes {
+    background-color: #e4e4e4;
+    color: #777;
+}
+
+.dia_calendario.dia_seleccionado {
+    border: 3px solid #f1c40f;   /* Amarillo */
+}
+
+.sesion_resumen,
+.sesion_resumen_lista {
+    margin-bottom: 3px;
+    cursor: pointer;
+}
+
+/*calendario*/
+#bloque_sesiones_dia,
+#bloque_detalle_sesion {
+    margin: 30px 20px;
+    padding-bottom: 20px;
+}
+
+.botones_sesion button {
+    margin-right: 10px;
+}
+
+button {
+  margin: 5px 5px;
+}
+
+
+/*campos con error de validación en registro_sesion*/
+.error {
+  border: 2px solid red;
+}
+
+/*campo del mensaje de error en validación del login*/
+.campo_error {
+  display: block;
+  font-size: 1 rem;
+  color: red; 
+  margin-top: 2px;
+}

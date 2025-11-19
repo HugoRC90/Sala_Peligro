@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Nuevo Registro</title>
+</head>
+
+<body>
+    <div id="barra_superior">
+        <div id="barra_info">
+            <span id="user_nombre"></span>
+            <span id="user_rol"></span>
+        </div>
+        <button id="btn_logout">Cerrar sesión</button>
+    </div>
+
+    <h1>Nuevo Registro</h1>
+    <form id="form_registro">
+        <label for="seleccionar_usuario">Usuario:
+            <select id="seleccionar_usuario" required>
+                <option value="" disabled selected>Seleccione un usuario</option>
+            </select>
+        </label>
+        <br>
+        <label for="fecha">Fecha (próxima semana):
+            <input type="date" id="fecha" required>
+        </label>
+        <label for="hora">Hora:
+            <input type="time" id="hora" step="3600" min="08:00" max="20:00" required>
+        </label>
+        <br><br>
+        <label for="sesion_especial">Sesión especial:
+            <input type="checkbox" id="sesion_especial">
+        </label>
+        <br><br>
+        <label for="objetivo">Objetivo:
+            <textarea id="objetivo" placeholder="Indica el objetivo de la sesión..." cols="50" rows="4"></textarea>
+        </label>
+        <br><br>
+        <label for="evaluacion_prevista">Evaluación prevista:
+            <input type="checkbox" id="evaluacion_prevista" disabled>
+        </label>
+        <br><br>
+        <button type="submit">Crear reserva</button>
+    </form>
+    <br>
+    <button id="calendario">Ver el calendario de reservas</button>
+    <br>
+    <div class="amenazas-contenedor">
+        <div id="amenazas_disponibles" class="amenazas-col">
+            <h3>Amenazas disponibles</h3>
+            <!--Aquí carga el JS las amenazas-->
+        </div>
+
+        <div id="amenazas_seleccionadas" class="amenazas-col">
+            <h3>Amenazas seleccionadas</h3>
+            <!--Aquí añadimos los clones que seleccionamos del div de las disponibles-->
+        </div>
+    </div>
+    
+    <script src="../js/registro_sesion.js"></script>
+</body>
+
+</html>

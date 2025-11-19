@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <div id="login_fondo" class="bg-inicio">
+        <div id="login_contenedor">
+            <h1>Acceso</h1>
+            <form id="form_login">
+                <label for="usuario">Usuario:
+                    <input type="text" id="usuario" required>
+                </label>
+                <span id="error_usuario" class="campo_error"></span>
+                <br><br>
+                <label for="pass">Contraseña:
+                    <input type="password" id="pass" required>
+                </label>
+                <span id="error_pass" class="campo_error"></span>
+                <br><br>
+                <button type="submit">Entrar</button>
+            </form>
+            <p id="msg"></p>
+        </div>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+
+</html>

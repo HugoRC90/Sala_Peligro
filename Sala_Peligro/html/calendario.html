@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de reservas</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div id="barra_superior">
+        <div id="barra_info">
+            <span id="user_nombre"></span>
+            <span id="user_rol"></span>
+        </div>
+        <button id="btn_logout">Cerrar sesión</button>
+    </div>
+    <button id="btn_ir_registro">Regresar a reservas</button>
+    <h1>Calendario de noviembre</h1>
+
+    <div id="contenedor_calendario">
+
+        <div id="cabecera_dias">
+            <div class="dia_semana">L</div>
+            <div class="dia_semana">M</div>
+            <div class="dia_semana">X</div>
+            <div class="dia_semana">J</div>
+            <div class="dia_semana">V</div>
+            <div class="dia_semana">S</div>
+            <div class="dia_semana">D</div>
+        </div>
+
+        <!-- Aquí el JS pintará los 35 divs de los días -->
+        <div id="calendario_noviembre"></div>
+    </div>
+
+    <div id="bloque_sesiones_dia">
+        <h2>Sesiones del día <span id="dia_seleccionado"></span></h2>
+        <div id="lista_sesiones_dia"></div>
+    </div>
+
+    <div id="bloque_detalle_sesion">
+        <h2>Detalle de la sesión</h2>
+        <div id="detalle_sesion"></div>
+    </div>
+
+    <script src="../js/calendario.js"></script>
+</body>
+
+</html>
